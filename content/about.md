@@ -1,3 +1,3 @@
 ---
-title: "關於我"
+title: "About Haku"
 ---

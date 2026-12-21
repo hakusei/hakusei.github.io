@@ -25,23 +25,23 @@ theme = 'PaperMod'
 
 [menu]
   [[menu.main]]
-    name = '文章'
+    name = 'Posts'
     url = '/posts/'
     weight = 1
   [[menu.main]]
-    name = '封存'
+    name = 'Archives'
     url = '/archives/'
     weight = 2
   [[menu.main]]
-    name = '標籤'
+    name = 'Tags'
     url = '/tags/'
     weight = 3
   [[menu.main]]
-    name = '搜尋'
+    name = 'Search'
     url = '/search/'
     weight = 4
   [[menu.main]]
-    name = '關於我'
+    name = 'About Haku'
     url = '/about/'
     weight = 5
 
