@@ -2,6 +2,7 @@ baseURL = 'https://example.org/'
 locale = 'zh-TW'
 hasCJKLanguage = true
 title = 'Haku Blog'
+ignoreFiles = ['_templates']
 theme = 'PaperMod'
 
 [params]
