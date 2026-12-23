@@ -9,7 +9,7 @@ tags:
 cover:
   image: cover.png
   alt: 文章封面
-  hiddenInSingle: true
+  hiddenInSingle: false
 ---
 ## 前言
 
