@@ -3,11 +3,15 @@ date = '2026-01-26T21:38:09+08:00'
 draft = false
 title = '2026 AWS Certified Solutions Architect — Professional (SAP-C02) AWS 證照準備心得'
 tags = ['AWS', 'AWS Certification', 'AWS SAP', 'Solutions Architect']
+[cover]
+image = 'cover.png'
+alt = 'AWS SAP-C02 證照心得'
+hiddenInSingle = true
 +++
 
 > 本文最初發表於 [Medium](https://medium.com/@hakusei6161/2026-aws-certified-solutions-architect-professional-sap-c02-aws-%E8%AD%89%E7%85%A7%E6%BA%96%E5%82%99%E5%BF%83%E5%BE%97-3beea4176bcd)。
 
-![AWS SAP 證照](img-01.png)
+![AWS SAP 證照](img-01.png "AWS SAP 證照")
 
 ## 前言
 
@@ -36,7 +40,7 @@ tags = ['AWS', 'AWS Certification', 'AWS SAP', 'Solutions Architect']
 
 在教材選擇上，與 SAA 相同，我主要是看 Udemy 上 的線上課程 [Ultimate AWS Certified Solutions Architect Professional 2026](https://www.udemy.com/course/aws-solutions-architect-professional/)。同樣都是 Stephane Maarek 老師的線上課，因為 SAP 都是 SAA 的細節延伸，所以就沒有 Hands-on 實作演練，而是更深入地涵蓋各個層面的考題，並根據不同的服務與企業場景劃分章節。看課程影片我會先把講義投影片下載下來，邊聽邊作筆記，如果聽了還是不太懂的話，就會把這段講義 ChatGPT 去請 AI 解釋再補充到投影片上。
 
-![(遇到過去沒看過且複雜的觀念時，就會在投影片裡直接註記！)](img-02.png)
+![(AWS SAP 筆記)](img-02.png "遇到過去沒看過且複雜的觀念時，就會在投影片裡直接註記！")
 
 ## 題目練習
 
@@ -50,11 +54,11 @@ tags = ['AWS', 'AWS Certification', 'AWS SAP', 'Solutions Architect']
 
 SAP 的題目難度與 SAA 相比又上升了一個層次，除了題目本身難度與複雜度提升之外，還有就是時間上的問題！正式考試須在 180 分鐘內完成 75 題。實際考試題目可以有多長呢 … 可以參考 [Practice Exam AWS Certified Solutions Architect Professional](https://www.udemy.com/course/practice-exam-aws-certified-solutions-architect-professional/) 提供的範例問題：
 
-![(題目真的又臭又長…都快搞不清楚是在考雲端架構還是在考英文閱讀了)](img-03.png)
+![(AWS SAP 考試題目範例)](img-03.png "題目真的又臭又長…都快搞不清楚是在考雲端架構還是在考英文閱讀了")
 
 當然實際考試不是每一題都這麼長，但這種長度的題目數量也不少，所以時間真的會不夠用。雖然可以申請額外的 **ESL 英文加時 30 分鐘**變成 210 分鐘，但時間依然非常緊繃 (等於一題 2.8 分鐘內要完成)。我最後是差不多在最後 3 分鐘時才寫完，幾乎沒有檢查的時間…
 
-![(可以在報名前先在報名系統申請ESL 非英文考生加時，非常有幫助)](img-04.png)
+![(ESL+30min)](img-04.png "可以在報名前先在報名系統申請ESL 非英文考生加時，非常有幫助")
 
 另外在報名考試的時候可以選擇用中文考試，我 SAA 考英文，這次 SAP 就選用中文來考試。選擇中文考試的話題目預設會顯示簡體中文，介面上方會有「顯示英文」按鈕，按下去後會彈出一個有英文題目的視窗。只是這個視窗會擋住原本中文的題目，所以要對照的時候要挪來挪去滿麻煩的…，所以如果對英文閱讀有信心我是覺得不用特別選中文考試。
 
@@ -82,7 +86,7 @@ SAP 的題目難度與 SAA 相比又上升了一個層次，除了題目本身�
 
 回顧這幾個月的備考過程，雖然每天看講義、練題目的過程很辛苦，但在收到 SAP 考試結果的那一刻，確實有一種一切都值得了的釋放感～也很開心達成原本訂下的目標。話雖然這麼說，證照只是一個里程碑，實際在面對客戶千奇百怪的架構問題與技術難題的時候，我還是深深體會到自己還是太菜了～
 
-![拿到這張證書一切辛苦都值得了！](img-05.png)
+![SAP cretified](img-05.png "拿到這張證書一切辛苦都值得了！")
 
 下一步的目標應該就是考 GCP PCA (Professional Cloud Architect)，把 GCP 的專業級證照補齊，然後再回頭考 AWS Certified AI Practitioner 跟 AWS Certified SysOps Administrator (SOA)，強化自己在 AI 跟雲端維運上的能力。
 

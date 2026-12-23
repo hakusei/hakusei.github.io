@@ -3,6 +3,10 @@ date = '2026-01-01T14:31:00+08:00'
 draft = false
 title = '嗨!第一篇文章'
 tags = ['Diary']
+[cover]
+image = 'cover.png'
+alt = '文章封面'
+hiddenInSingle = true
 +++
 
 這是我部落格的第一篇文章 🎉
@@ -11,7 +15,7 @@ tags = ['Diary']
 
 想把學到的東西整理下來，也留下自己的紀錄。
 
-![我在2025的演講](myfirstpic.jpg)
+![我在2025的演講](myfirstpic.jpg "2025-10 從雲端下到棋盤｜技術人的圍棋・跨域體驗 AI 交流會")
 
 ## Markdown 小練習
 
