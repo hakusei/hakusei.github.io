@@ -54,6 +54,7 @@ AWS Continuum 是一項自主式 (autonomous) 資安服務，核心概念是把�
 **AWS Context**
 
 AWS Context 解決的是「agent 看得到資料，卻不懂資料彼此怎麼關聯」的問題。它**自動建立一張「活的資料地圖」(context graph)**，把企業的業務名詞、規則與政策標好，讓 agent 直接查圖、只取用相關部分，答得更快、更省、更準；而且會越用越聰明：一次更正就回饋進圖，其他 agent 下次不再犯，同時沿用 IAM 權限、每個答案都可回溯稽核。在支援的 AWS 資料服務上，建立與儲存 context graph 免費；Ontologies 與 Snowflake、Databricks 目錄支援已進入預覽，Context for code 則預計將於明年初推出。
+
 ![AWS Context](image03.png "re:Invent 上的 EXPO 也有 AWS 的展區，會有專人介紹 AWS 的服務")
 
 **Athena powered by DuckDB (preview)**
